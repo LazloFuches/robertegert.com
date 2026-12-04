@@ -9,11 +9,13 @@ ogImage: "/assets/images/after-images/01.jpg"
 ---
 
 <div class="cw-landing">
-  <header class="cw-landing__header">
-    <h1 class="cw-landing__title">Current Work: After Images, 2026</h1>
-    <p class="cw-landing__inquiry-note">Works available by inquiry</p>
-    <p class="cw-landing__gallery-note">Gallery and curatorial inquiries welcome. <a href="/contact/">Contact</a></p>
-  </header>
+  <div class="breadcrumb">
+    <span>Current Work</span> <span class="breadcrumb-sep">/</span> <span>After Images</span>
+  </div>
+  <div class="project-header">
+    <h1 class="project-title-large">After Images</h1>
+    <span class="project-year-large">2026</span>
+  </div>
 
   <div class="cw-landing__grid">
     {%- for artwork in collections.currentWorkArtworks %}
