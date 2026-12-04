@@ -28,6 +28,11 @@ export async function getFile(env, path, branch = 'dev') {
   return { content, sha: data.sha };
 }
 
+export async function getFileBase64(env, path, branch = 'dev') {
+  const data = await gh(env, `${repo(env)}/contents/${path}?ref=${branch}`);
+  return { content: data.content.replace(/\n/g, ''), sha: data.sha };
+}
+
 export async function listDirectory(env, path, branch = 'dev') {
   try {
     return await gh(env, `${repo(env)}/contents/${path}?ref=${branch}`);

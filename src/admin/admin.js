@@ -278,6 +278,34 @@
     document.getElementById('detail-studio').value = d.studio || '';
     document.getElementById('detail-section').value = d.section || 'catalogue';
 
+    var gradBtn = document.getElementById('btn-graduate');
+    if (d.section === 'current') {
+      gradBtn.classList.remove('hidden');
+      gradBtn.onclick = function () {
+        if (!confirm('Move "' + d.title + '" to catalogue?')) return;
+        gradBtn.disabled = true;
+        gradBtn.textContent = 'Moving...';
+        api('PUT', '/project/' + d.slug, {
+          title: d.title, year: d.year, studio: d.studio,
+          section: 'catalogue',
+          images: d.images, thumbnail: d.thumbnail
+        })
+        .then(function () {
+          toast('Moved to catalogue', 'success');
+          d.section = 'catalogue';
+          loadProjects();
+          renderCollectionDetail();
+        })
+        .catch(function (e) {
+          toast('Failed: ' + e.message, 'error');
+          gradBtn.disabled = false;
+          gradBtn.textContent = 'Move to Catalogue';
+        });
+      };
+    } else {
+      gradBtn.classList.add('hidden');
+    }
+
     var heading = document.getElementById('detail-image-heading');
     heading.textContent = 'Images (' + (d.images ? d.images.length : 0) + ')';
 
@@ -344,6 +372,11 @@
         thumbBtn.disabled = true;
       }
 
+      var moveBtn = document.createElement('button');
+      moveBtn.className = 'btn secondary btn-sm';
+      moveBtn.textContent = 'Move';
+      moveBtn.onclick = function () { startMoveImage(i, img); };
+
       var removeBtn = document.createElement('button');
       removeBtn.className = 'btn danger btn-sm';
       removeBtn.textContent = 'Remove';
@@ -351,6 +384,7 @@
 
       actions.appendChild(editBtn);
       actions.appendChild(thumbBtn);
+      actions.appendChild(moveBtn);
       actions.appendChild(removeBtn);
       body.appendChild(actions);
 
@@ -467,6 +501,51 @@
       loadProjects();
     })
     .catch(function (e) { toast('Failed to remove: ' + e.message, 'error'); });
+  }
+
+  // --- Move Image ---
+
+  function startMoveImage(index, img) {
+    var card = document.getElementById('img-card-' + index);
+    var body = card.querySelector('.image-card-body');
+    var otherCollections = projects.filter(function (p) { return p.slug !== currentDetail.slug; });
+
+    if (otherCollections.length === 0) {
+      toast('No other collections to move to', 'error');
+      return;
+    }
+
+    var options = otherCollections.map(function (p) {
+      return '<option value="' + escAttr(p.slug) + '">' + esc(p.title) + ' (' + (p.count || 0) + ')</option>';
+    }).join('');
+
+    body.innerHTML =
+      '<div class="image-card-title">' + esc(img.title || 'Untitled') + '</div>' +
+      '<div class="move-image-form">' +
+        '<label style="font-size:13px;color:var(--text-light);">Move to:</label>' +
+        '<select id="move-target-' + index + '" class="field-input" style="margin:6px 0;">' + options + '</select>' +
+        '<div class="image-card-actions">' +
+          '<button class="btn primary btn-sm" id="move-confirm-' + index + '">Move</button>' +
+          '<button class="btn secondary btn-sm" id="move-cancel-' + index + '">Cancel</button>' +
+        '</div>' +
+      '</div>';
+
+    document.getElementById('move-confirm-' + index).onclick = function () {
+      var targetSlug = document.getElementById('move-target-' + index).value;
+      this.disabled = true;
+      this.textContent = 'Moving...';
+      api('POST', '/project/' + currentDetail.slug + '/move-image', { src: img.src, targetSlug: targetSlug })
+      .then(function () {
+        toast('Image moved', 'success');
+        loadCollectionDetail(currentDetail.slug);
+        loadProjects();
+      })
+      .catch(function (e) { toast('Failed to move: ' + e.message, 'error'); });
+    };
+
+    document.getElementById('move-cancel-' + index).onclick = function () {
+      renderCollectionDetail();
+    };
   }
 
   // --- File Upload (Add Image tab) ---
