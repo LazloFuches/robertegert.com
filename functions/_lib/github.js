@@ -29,7 +29,12 @@ export async function getFile(env, path, branch = 'dev') {
 }
 
 export async function listDirectory(env, path, branch = 'dev') {
-  return gh(env, `${repo(env)}/contents/${path}?ref=${branch}`);
+  try {
+    return await gh(env, `${repo(env)}/contents/${path}?ref=${branch}`);
+  } catch (err) {
+    if (err.message.includes('404')) return [];
+    throw err;
+  }
 }
 
 export async function putFile(env, path, content, sha, message, branch = 'dev') {
