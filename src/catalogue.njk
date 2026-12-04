@@ -9,16 +9,20 @@ permalink: /catalogue/
 <div class="catalogue-page">
   <h1 class="catalogue-page__title">Catalogue of Work, 1984&ndash;Present</h1>
   <div class="press-columns">
+    {%- for project in projects %}
+      {%- if project.section == "current" %}
     <div class="press-entry project-entry">
-      <span class="project-entry-date">2024&ndash;2026</span>
+      <span class="project-entry-date">{{ project.year }}</span>
       <a href="/current-work/">
-        {% image "/assets/images/after-images/01.jpg", "Current Work", "thumbnail" %}
+        {% image project.thumbnail, project.title, "thumbnail" %}
       </a>
       <div class="project-entry-meta">
-        <a href="/current-work/" class="project-entry-title"><span class="project-entry-label">Series:</span> Current Work</a>
-        <span class="project-entry-details">{{ collections.currentWorkArtworks.length }} works</span>
+        <a href="/current-work/" class="project-entry-title"><span class="project-entry-label">Series:</span> {{ project.title }}</a>
+        <span class="project-entry-details">{{ project.count }} works</span>
       </div>
     </div>
+      {%- endif %}
+    {%- endfor %}
     {%- for project in projects %}
       {%- if project.section == "catalogue" %}
     <div class="press-entry project-entry">
