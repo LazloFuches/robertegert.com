@@ -4,18 +4,18 @@
     "slug": "after-images",
     "year": "2026",
     "studio": "Rectory House",
-    "thumbnail": "/assets/images/placeholder.jpg",
+    "thumbnail": "/assets/images/after-images/01.jpg",
     "count": 7,
     "section": "current"
   },
   {
     "title": "Small Worlds",
     "slug": "small-worlds",
-    "year": "2026",
+    "year": "2024",
     "studio": "Bronx, NY",
     "thumbnail": "/assets/images/small-worlds/16.jpg",
     "count": 16,
-    "section": "current"
+    "section": "catalogue"
   },
   {
     "title": "Nocturnes",
