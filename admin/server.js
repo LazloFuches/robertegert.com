@@ -67,12 +67,12 @@ function parseYamlFrontmatter(content) {
   for (let i = 1; i < imageBlocks.length; i++) {
     const block = '  - src:' + imageBlocks[i];
     const img = {};
-    const srcMatch = block.match(/src:\s*(.+)/);
-    const titleMatch = block.match(/title:\s*(.+)/);
-    const mediumMatch = block.match(/medium:\s*(.+)/);
-    const dimMatch = block.match(/dimensions:\s*(.+)/);
-    const dateMatch = block.match(/date:\s*"?(.+?)"?\s*$/m);
-    const collMatch = block.match(/collection:\s*(.+)/);
+    const srcMatch = block.match(/src:[ \t]*(.+)/);
+    const titleMatch = block.match(/title:[ \t]*(.+)/);
+    const mediumMatch = block.match(/medium:[ \t]*(.+)/);
+    const dimMatch = block.match(/dimensions:[ \t]*(.*)/);
+    const dateMatch = block.match(/date:[ \t]*"?(.+?)"?\s*$/m);
+    const collMatch = block.match(/collection:[ \t]*(.*)/);
 
     img.src = srcMatch ? srcMatch[1].trim() : '';
     img.title = titleMatch ? titleMatch[1].trim() : '';
