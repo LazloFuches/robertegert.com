@@ -1,12 +1,41 @@
-# Renamed paintings (August 2026)
-/current-work/the-price-to-pay-for-thinking/ /current-work/interior-dialogue/ 301
-/current-work/something-lives/ /current-work/superficial-resemblance/ 301
-/current-work/flames/ /current-work/forest/ 301
-/current-work/branches/ /current-work/night-sky/ 301
-/current-work/dusty-light/ /current-work/dust/ 301
-/current-work/smoke/ /current-work/untitled/ 301
-/current-work/orb/ /current-work/vernal-fantasy-orb/ 301
-/current-work/fantasy/ /current-work/inversion-of-things/ 301
+# Small Worlds paintings moved from Current Work to Catalogue (December 2026)
+/current-work/sprite/ /projects/small-worlds/1/ 301
+/current-work/planets/ /projects/small-worlds/2/ 301
+/current-work/superficial-resemblance/ /projects/small-worlds/3/ 301
+/current-work/the-months/ /projects/small-worlds/4/ 301
+/current-work/seven-celestial-bodies/ /projects/small-worlds/5/ 301
+/current-work/forest/ /projects/small-worlds/6/ 301
+/current-work/five-distant-moons/ /projects/small-worlds/7/ 301
+/current-work/illumination/ /projects/small-worlds/8/ 301
+/current-work/class-of-1967/ /projects/small-worlds/9/ 301
+/current-work/dust/ /projects/small-worlds/10/ 301
+/current-work/inversion-of-things/ /projects/small-worlds/11/ 301
+/current-work/night-sky/ /projects/small-worlds/12/ 301
+/current-work/tempest/ /projects/small-worlds/13/ 301
+/current-work/confused-sea/ /projects/small-worlds/15/ 301
+/current-work/vernal-fantasy-orb/ /projects/small-worlds/16/ 301
+
+# Removed paintings (no longer in any collection)
+/current-work/interior-dialogue/ /projects/small-worlds/ 301
+/current-work/forest-floor/ /current-work/ 301
+/current-work/groto/ /current-work/grotto/ 301
+
+# Renamed paintings (August 2026) - updated targets after Small Worlds move
+/current-work/the-price-to-pay-for-thinking/ /projects/small-worlds/ 301
+/current-work/something-lives/ /projects/small-worlds/3/ 301
+/current-work/flames/ /projects/small-worlds/6/ 301
+/current-work/branches/ /projects/small-worlds/12/ 301
+/current-work/dusty-light/ /projects/small-worlds/10/ 301
+/current-work/smoke/ /projects/small-worlds/14/ 301
+/current-work/orb/ /projects/small-worlds/16/ 301
+/current-work/fantasy/ /projects/small-worlds/11/ 301
+
+# Deleted projects
+/projects/figures/ /catalogue/ 301
+/projects/memory-architecture/ /catalogue/ 301
+/projects/archive-of-the-20th-century/ /projects/late-20th-century/ 301
+/projects/archive-of-the-20th-century/* /projects/late-20th-century/ 301
+/projects/project-one/ /catalogue/ 301
 
 # Old projects index (replaced by catalogue)
 /projects/ /catalogue/ 301
