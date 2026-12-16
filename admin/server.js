@@ -77,7 +77,7 @@ function parseYamlFrontmatter(content) {
     img.src = srcMatch ? srcMatch[1].trim() : '';
     img.title = titleMatch ? titleMatch[1].trim() : '';
     img.medium = mediumMatch ? mediumMatch[1].trim() : '';
-    img.dimensions = dimMatch ? dimMatch[1].trim() : '';
+    img.dimensions = dimMatch ? dimMatch[1].trim().replace(/^""$/, '') : '';
     img.date = dateMatch ? dateMatch[1].trim() : '';
     img.collection = collMatch ? collMatch[1].trim() : '';
 
@@ -96,7 +96,7 @@ function buildNjkContent(fm) {
     yaml += `  - src: ${img.src}\n`;
     yaml += `    title: ${img.title}\n`;
     yaml += `    medium: ${img.medium}\n`;
-    yaml += `    dimensions: ${img.dimensions}\n`;
+    yaml += `    dimensions: ${img.dimensions || '""'}\n`;
     yaml += `    date: "${img.date}"\n`;
     yaml += `    collection: ${img.collection || ''}\n`;
   }
