@@ -33,6 +33,13 @@ description: "Robert Egert is a painter based in Ontario, Canada. Biography, exh
     </div>
     {%- endfor %}
 
+    <h2 class="bio-section-title">Writing</h2>
+    <ul class="bio-show-list">
+      {%- for entry in exhibitions.writing %}
+      <li>{{ entry }}</li>
+      {%- endfor %}
+    </ul>
+
     <h2 class="bio-section-title">Education</h2>
     <ul class="bio-show-list">
       {%- for entry in exhibitions.education %}
