@@ -1,10 +1,22 @@
 {
   "shows": [
     {
+      "year": "2027",
+      "entries": [
+        "Solo Exhibition, Trinity Gallery, Ottawa, ON (scheduled)"
+      ]
+    },
+    {
+      "year": "2026",
+      "entries": [
+        "Inaugural Exhibition, Culture in Residence, Bank Street, Ottawa, ON"
+      ]
+    },
+    {
       "year": "2025",
       "entries": [
         "Solo Exhibition: Other Natures, Rockland Center for the Arts, West Nyack, NY",
-        "Studio Space Ottawa, Wallack Gallery, Ottawa Ontario"
+        "Studio Space Ottawa, Wallack Gallery, Ottawa, ON"
       ]
     },
     {
@@ -121,6 +133,12 @@
         "Civilian Warfare, New York, NY. Solo Exhibition, Paintings"
       ]
     }
+  ],
+  "writing": [
+    "Flash Art International, reviews and features",
+    "Hyperallergic, guest contributor",
+    "Williamsburg & Greenpoint Arts and Culture, contributing editor and reviewer",
+    "Breukelen, contributing editor and reviewer"
   ],
   "education": [
     "MLA, City University of New York Center for Cultural Studies, New York, NY",
