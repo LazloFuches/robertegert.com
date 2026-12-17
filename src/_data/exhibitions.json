@@ -1,11 +1,61 @@
 {
-  "shows": [
+  "solo": [
     {
       "year": "2027",
       "entries": [
-        "Solo Exhibition, Trinity Gallery, Ottawa, ON (scheduled)"
+        "Fables and Phantasms, Trinity Gallery, Ottawa, ON (scheduled)"
       ]
     },
+    {
+      "year": "2025",
+      "entries": [
+        "Other Natures, Rockland Center for the Arts, West Nyack, NY"
+      ]
+    },
+    {
+      "year": "2018",
+      "entries": [
+        "Great Plains, SRO Gallery, Brooklyn, NY"
+      ]
+    },
+    {
+      "year": "2017",
+      "entries": [
+        "Bonsai Garden, Holland Tunnel Gallery, Brooklyn, NY"
+      ]
+    },
+    {
+      "year": "2015",
+      "entries": [
+        "Morphopolis, Ethan Pettit Gallery, Brooklyn, NY"
+      ]
+    },
+    {
+      "year": "2013",
+      "entries": [
+        "Works on Paper, Valentine Gallery, Ridgewood, NY"
+      ]
+    },
+    {
+      "year": "2011",
+      "entries": [
+        "Unbuilt: Imagined Sculptures, Rockland Center for the Arts, West Nyack, NY"
+      ]
+    },
+    {
+      "year": "1984",
+      "entries": [
+        "White Columns, New York, NY"
+      ]
+    },
+    {
+      "year": "1983",
+      "entries": [
+        "Civilian Warfare, New York, NY"
+      ]
+    }
+  ],
+  "group": [
     {
       "year": "2026",
       "entries": [
@@ -15,20 +65,19 @@
     {
       "year": "2025",
       "entries": [
-        "Solo Exhibition: Other Natures, Rockland Center for the Arts, West Nyack, NY",
         "Studio Space Ottawa, Wallack Gallery, Ottawa, ON"
       ]
     },
     {
       "year": "2024",
       "entries": [
-        "Synchronicity, Georgetown Arts and Cultural Center, Georgetown Connecticut",
+        "Synchronicity, Georgetown Arts and Cultural Center, Georgetown, CT",
         "The Big Small Show, The Drawing Rooms, Jersey City, NJ",
         "Between Friends, Metaphor Projects, Brooklyn, NY"
       ]
     },
     {
-      "year": "2023–24",
+      "year": "2023-24",
       "entries": [
         "Other Life Forms, Garner Arts Center, Garnerville, NY. Co-curated with Jacqueline Shatz"
       ]
@@ -48,15 +97,8 @@
     {
       "year": "2018",
       "entries": [
-        "Great Plains: solo exhibition of Paintings, SRO Gallery, Brooklyn, NY",
         "Big Small Show, The Drawing Rooms at Victory Hall, Jersey City, NJ, curated by Anne Trauben",
         "Paintings by Robert Egert, Victory Hall, Jersey City, NJ, curated by Jim Pustorino"
-      ]
-    },
-    {
-      "year": "2017",
-      "entries": [
-        "Bonsai Garden: solo exhibition of Small Paintings, Holland Tunnel Gallery, Brooklyn, NY"
       ]
     },
     {
@@ -70,42 +112,34 @@
     {
       "year": "2015",
       "entries": [
-        "Morphopolis: New Paintings by Robert Egert and Friends, Ethan Pettit Gallery, Brooklyn, NY",
-        "La leçon du printemps, Paintings with Elise Tak and Hendrika ter Elst, Issyra Gallery, Hoboken, NJ"
+        "La lecon du printemps, Paintings with Elise Tak and Hendrika ter Elst, Issyra Gallery, Hoboken, NJ"
       ]
     },
     {
       "year": "2014",
       "entries": [
         "Diorama, Installation at The Rockland Center for the Arts, West Nyack, NY",
-        "Full House (East), Curated by Ethan Pettit, Brooklyn, NY",
-        "Full House (West), Curated by Paulette Meyers-Rich and Davis Rich, St. Paul, Minnesota"
+        "Full House (East), curated by Ethan Pettit, Brooklyn, NY",
+        "Full House (West), curated by Paulette Meyers-Rich and Davis Rich, St. Paul, MN"
       ]
     },
     {
       "year": "2013",
       "entries": [
-        "Works on Paper, Valentine Gallery, Ridgewood, NY",
         "Reimagine, Dye Works Gallery, Garnerville, NY",
-        "Drafted, Schema Projects, Brooklyn"
+        "Drafted, Schema Projects, Brooklyn, NY"
       ]
     },
     {
       "year": "2012",
       "entries": [
         "NurtureArt Benefit, New York, NY",
-        "Wackadoodle, Ethan Pettit Contemporary Art, Brooklyn",
+        "Wackadoodle, Ethan Pettit Contemporary Art, Brooklyn, NY",
         "Ballot Show, Frontroom, Brooklyn, NY",
         "Inaugural exhibit, Ethan Pettit Contemporary, Brooklyn, NY",
         "Scavenge Study, Sequoia Editions, Amsterdam, Netherlands",
         "Resurrection, Dyeworks Gallery, Garnerville, NY",
         "Grand Harvest, Williamsburg Art and Historical Center, Brooklyn, NY"
-      ]
-    },
-    {
-      "year": "2011",
-      "entries": [
-        "Unbuilt: Imagined Sculptures, Rockland Center for the Arts, NY"
       ]
     },
     {
@@ -118,19 +152,7 @@
     {
       "year": "1985",
       "entries": [
-        "Holly Solomon Gallery, New York, NY. 57th between A and B, group exhibition"
-      ]
-    },
-    {
-      "year": "1984",
-      "entries": [
-        "White Columns, New York, NY. Solo Exhibition, Paintings"
-      ]
-    },
-    {
-      "year": "1983",
-      "entries": [
-        "Civilian Warfare, New York, NY. Solo Exhibition, Paintings"
+        "Holly Solomon Gallery, New York, NY"
       ]
     }
   ],

@@ -9,7 +9,7 @@ description: "Robert Egert is a painter based in Ontario, Canada. Biography, exh
 
   <div class="bio-subnav">
     <a href="#bio">Bio</a>
-    <a href="#cv">Exhibition History</a>
+    <a href="#cv">CV</a>
   </div>
 
   <div class="bio-intro" id="bio">
@@ -21,8 +21,20 @@ description: "Robert Egert is a painter based in Ontario, Canada. Biography, exh
   </div>
 
   <div class="bio-exhibitions" id="cv">
-    <h2 class="bio-heading">Exhibition History</h2>
-    {%- for group in exhibitions.shows %}
+    <h2 class="bio-heading">Solo Exhibitions</h2>
+    {%- for group in exhibitions.solo %}
+    <div class="bio-year-group">
+      <span class="bio-year">{{ group.year }}</span>
+      <ul class="bio-show-list">
+        {%- for entry in group.entries %}
+        <li>{{ entry }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+
+    <h2 class="bio-section-title">Group Exhibitions</h2>
+    {%- for group in exhibitions.group %}
     <div class="bio-year-group">
       <span class="bio-year">{{ group.year }}</span>
       <ul class="bio-show-list">
